@@ -1,0 +1,4 @@
+transaction_id,amount,currency,status
+TXN004,550,USD,completed
+TXN005,900,USD,completed
+TXN006,80,USD,failed

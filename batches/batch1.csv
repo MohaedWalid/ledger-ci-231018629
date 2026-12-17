@@ -1,0 +1,4 @@
+transaction_id,amount,currency,status
+TXN001,120,USD,completed
+TXN002,700,USD,completed
+TXN003,300,USD,pending
