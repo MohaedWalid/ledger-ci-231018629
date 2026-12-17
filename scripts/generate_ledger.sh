@@ -6,12 +6,14 @@ OUTPUT="reports/ledger_report.md"
 
 mkdir -p reports
 
-echo "# Payment Ledger Report" > "$OUTPUT"
-echo "" >> "$OUTPUT"
-echo "Threshold: $THRESHOLD USD" >> "$OUTPUT"
-echo "" >> "$OUTPUT"
-echo "| Transaction ID | Amount | Currency | Status |" >> "$OUTPUT"
-echo "|---|---:|---|---|" >> "$OUTPUT"
+{
+echo "# Payment Ledger Report"
+echo ""
+echo "Threshold: $THRESHOLD USD"
+echo ""
+echo "| Transaction ID | Amount | Currency | Status |"
+echo "|---|---|---|---|"
+} > "$OUTPUT"
 
 for file in batches/*.csv; do
 tail -n +2 "$file" | while IFS=, read -r id amount currency status; do
