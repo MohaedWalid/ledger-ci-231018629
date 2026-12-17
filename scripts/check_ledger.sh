@@ -18,7 +18,7 @@ fi
 while IFS=, read -r id amount currency status; do
     [[ "$id" == "transaction_id" ]] && continue
 
-    if [[ -z "￼ || "￼ ]]; then
+        if [[ -z "$id"  -z "$amount"  -z "$currency" || -z "$status" ]]; then
         echo "ERROR: Invalid row in $file"
         ERRORS=1
     fi
